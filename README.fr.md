@@ -4,6 +4,8 @@
 
 ![Sottotitoli: Vidéo dedans, sous-titres minutés dehors](docs/screenshot-sottotitoli-fr.png)
 
+![Démo Sottotitoli : importez, synchronisez, styles, exportez — pas à pas](docs/demo-sottotitoli-fr.gif)
+
 Web app, ton **sous-titreur vidéo local** : importe la vidéo, colle les dialogues, temps répartis en auto, ajuste-les dans l’éditeur, aperçu avec sous-titres sur la vidéo, export SRT/VTT. Tout reste sur ton appareil. Tourne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
