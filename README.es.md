@@ -4,6 +4,8 @@
 
 ![Sottotitoli: Video dentro, subtítulos temporizados fuera](docs/screenshot-sottotitoli-es.png)
 
+![Demo Sottotitoli: importa, sincroniza, estilos, exporta — paso a paso](docs/demo-sottotitoli-es.gif)
+
 Web app, tu **subtitulador de video local**: importa el video, pega los diálogos, tiempos repartidos en automático, ajústalos en el editor, vista previa con subtítulos sobre el video, exporta SRT/VTT. Todo queda en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
